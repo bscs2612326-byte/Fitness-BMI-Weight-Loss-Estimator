@@ -1,0 +1,424 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080d0b;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #080d0b;
+    padding: 20px 0;
+}
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: white !important;
+}
+
+.navbar-brand span,
+footer span {
+    color: #a3ff12;
+}
+
+.nav-link {
+    color: white !important;
+    margin: 0 10px;
+}
+
+.nav-link:hover {
+    color: #a3ff12 !important;
+}
+
+.join-btn,
+.main-btn {
+    background-color: #a3ff12;
+    color: #080d0b;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 5px;
+}
+
+.join-btn:hover,
+.main-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(110deg, #080d0b 55%, #17251a);
+    padding: 70px 0;
+}
+
+.tagline,
+.section-tag {
+    color: #a3ff12;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 65px;
+    font-weight: 900;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero h1 span,
+.highlights h2 span,
+.membership h2 span {
+    color: #a3ff12;
+}
+
+.hero-text {
+    color: #b9c2bb;
+    font-size: 17px;
+    max-width: 500px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.outline-btn {
+    color: white;
+    border: 1px solid #a3ff12;
+    padding: 12px 25px;
+    margin-left: 10px;
+}
+
+.outline-btn:hover {
+    background-color: #a3ff12;
+    color: black;
+}
+
+/* Hero Graphic */
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fitness-circle {
+    width: 330px;
+    height: 330px;
+    border-radius: 50%;
+    border: 3px solid #a3ff12;
+    background: radial-gradient(circle, #314b25, #101a13 70%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 50px rgba(163, 255, 18, 0.2);
+}
+
+.circle-text {
+    text-align: center;
+}
+
+.circle-text h2 {
+    font-size: 65px;
+    font-weight: 900;
+    color: #a3ff12;
+}
+
+.circle-text p {
+    letter-spacing: 2px;
+    font-size: 11px;
+}
+
+/* Highlights */
+.highlights,
+.membership {
+    padding: 90px 0;
+    text-align: center;
+}
+
+.highlights h2,
+.membership h2 {
+    font-size: 38px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.feature-card,
+.plan-card {
+    background-color: #121b15;
+    border: 1px solid #26372a;
+    padding: 35px 25px;
+    border-radius: 12px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.feature-card:hover,
+.plan-card:hover {
+    transform: translateY(-8px);
+    border-color: #a3ff12;
+}
+
+.feature-card h3 {
+    color: #a3ff12;
+    font-size: 45px;
+}
+
+.feature-card h4,
+.plan-card h3 {
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.feature-card p,
+.plan-card p {
+    color: #b9c2bb;
+    line-height: 1.7;
+}
+
+/* Membership */
+.plan-card h2 {
+    color: #a3ff12;
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.plan-card .btn {
+    margin-top: 20px;
+}
+
+.featured {
+    border: 2px solid #a3ff12;
+}
+
+/* Footer */
+footer {
+    background-color: #030604;
+    padding: 35px 15px;
+    text-align: center;
+    color: #b9c2bb;
+}
+
+footer h3 {
+    color: white;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+    .hero {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero-text {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image {
+        margin-top: 50px;
+    }
+
+    .fitness-circle {
+        width: 260px;
+        height: 260px;
+    }
+
+    .circle-text h2 {
+        font-size: 48px;
+    }
+
+    .highlights h2,
+    .membership h2 {
+        font-size: 29px;
+    }
+}
+
+/* Workout Page */
+
+.workout-hero {
+    padding: 90px 20px;
+    background: linear-gradient(120deg, #101b13, #080d0b);
+}
+
+.workout-hero h1 {
+    font-size: 48px;
+    font-weight: 900;
+    margin: 20px 0;
+}
+
+.highlights .row.mt-5 .col-lg-3 {
+    width: 50% !important;
+}
+
+.workout-hero h1 span {
+    color: #a3ff12;
+}
+
+.workout-hero p:not(.section-tag) {
+    color: #b9c2bb;
+}
+
+.workout-icon {
+    font-size: 45px;
+    color: #a3ff12;
+    font-weight: bold;
+}
+
+.workout-card ul {
+    text-align: left;
+    color: #b9c2bb;
+    line-height: 2;
+    margin-top: 20px;
+}
+
+.workout-card h5 {
+    color: #a3ff12;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.table {
+    border-color: #a3ff12;
+}
+
+.table thead th {
+    color: #a3ff12;
+}
+
+@media (max-width: 768px) {
+    .workout-hero h1 {
+        font-size: 34px;
+    }
+
+    .highlights .row.mt-5 .col-lg-3 {
+        width: 100% !important;
+    }
+}
+
+/* Registration Page */
+
+.registration-hero {
+    padding: 70px 20px;
+    background: linear-gradient(120deg, #101b13, #080d0b);
+}
+
+.registration-hero h1 {
+    font-size: 45px;
+    font-weight: 900;
+    margin: 20px 0;
+}
+
+.registration-hero h1 span {
+    color: #a3ff12;
+}
+
+.registration-hero p:not(.section-tag) {
+    color: #b9c2bb;
+}
+
+.registration-section {
+    padding: 70px 15px;
+    background-color: #080d0b;
+}
+
+.registration-box {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px;
+    background-color: #121b15;
+    border: 1px solid #354b38;
+    border-radius: 15px;
+}
+
+.registration-box h2 {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+.registration-box h2 span {
+    color: #a3ff12;
+}
+
+.registration-box p {
+    color: #b9c2bb;
+}
+
+.registration-box label {
+    color: white;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.registration-box .form-control,
+.registration-box .form-select {
+    background-color: #080d0b;
+    color: white;
+    border: 1px solid #354b38;
+    padding: 12px;
+}
+
+.registration-box .form-control:focus,
+.registration-box .form-select:focus {
+    border-color: #a3ff12;
+    box-shadow: 0 0 5px #a3ff12;
+}
+
+.registration-box .form-control::placeholder {
+    color: #89958b;
+}
+
+.registration-box .form-select option {
+    background-color: #121b15;
+    color: white;
+}
+
+.form-note {
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+
+    .registration-hero h1 {
+        font-size: 32px;
+    }
+
+    .registration-box {
+        padding: 25px 18px;
+    }
+
+    .registration-box h2 {
+        font-size: 23px;
+    }
+}
+
+/* IronPulse additions */
+.feature-card h3.result {
+    font-size: 36px;
+}
+
+.plan-card .per {
+    color: #b9c2bb;
+    font-size: 15px;
+}
+
+.popular-tag {
+    background-color: #a3ff12;
+    color: #080d0b;
+    padding: 3px 12px;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 4px;
+}
