@@ -11,7 +11,7 @@ from sklearn.linear_model import LinearRegression
 db = mysql.connector.connect(
     host= "127.0.0.1",
     user= "root",
-    password= "abcd123456789@@@",
+    password= "Enter Your Password",
     database= "fitness_db"
 )
 cur = db.cursor()
